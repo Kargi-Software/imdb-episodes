@@ -1,0 +1,1 @@
+{"updated":"2026-12-07T12:21:48.774254+00:00","episodes":10102984,"series":245569,"formatVersion":4,"shardStrategy":"parentId","valueShape":"id -> title (string only)","pathPattern":"episodes/{prefix}/{seriesId}.json"}
